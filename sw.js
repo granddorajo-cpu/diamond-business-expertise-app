@@ -1,4 +1,4 @@
-const CACHE_NAME = 'diamond-business-site-v8';
+const CACHE_NAME = 'diamond-business-site-v9';
 const APP_FILES = ['./', './index.html', './manifest.webmanifest', './icon.svg', './20261112_145958.jpg', './mohammed_abuarqoub%20(1).pdf'];
 
 self.addEventListener('install', event => {
