@@ -1,26 +1,13 @@
 {
-  "name": "Diamond & Business Expertise",
-  "short_name": "Diamond Business",
-  "description": "Diamond, gemstone and luxury watch expertise with business growth consulting.",
+  "name": "Mohammed Abu Arqoub | Executive Profile",
+  "short_name": "Mohammed Abu Arqoub",
+  "description": "Business growth, commercial strategy, diamonds and luxury watches.",
   "lang": "en",
   "start_url": "./?source=pwa",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait-primary",
-  "background_color": "#11100e",
-  "theme_color": "#11100e",
-  "icons": [
-    {
-      "src": "./icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any"
-    },
-    {
-      "src": "./icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "maskable"
-    }
-  ]
+  "background_color": "#100f0d",
+  "theme_color": "#100f0d",
+  "icons": [{"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"},{"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"maskable"}]
 }
