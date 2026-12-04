@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://granddorajo-cpu.github.io/diamond-business-expertise-app/sitemap.xml
