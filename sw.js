@@ -1,5 +1,5 @@
-const CACHE_NAME = 'diamond-business-site-v10';
-const APP_FILES = ['./', './index.html', './manifest.webmanifest', './icon.svg', './20261112_145958.jpg', './mohammed_abuarqoub%20(1).pdf'];
+const CACHE_NAME = 'diamond-business-site-v11';
+const APP_FILES = ['./', './index.html', './mohammad-professional-portrait.jpg', './manifest.webmanifest', './icon.svg', './20261112_145958.jpg', './mohammed_abuarqoub%20(1).pdf'];
 
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_FILES)));
