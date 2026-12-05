@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080d18">
+<title>Private Commercial & Strategic Intelligence Concepts — Mohammad Abuarqoub</title>
+<style>
+:root{--gold:#d8b56d;--gold2:#f5dfaa;--ink:#f4f0e7;--muted:#aeb9ca;--navy:#080d18;--panel:#101b2b}
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:var(--navy);color:var(--ink);font-family:Inter,Arial,sans-serif}
+body:before{content:"";position:fixed;inset:0;background:radial-gradient(ellipse at 75% 20%,#17325288,transparent 48%),linear-gradient(130deg,#080d18,#101b2b 60%,#080d18);z-index:-3}
+#film{position:relative;width:100%;height:100%;isolation:isolate}.grain{position:absolute;inset:-50%;opacity:.12;z-index:5;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.22'/%3E%3C/svg%3E");animation:grain .3s steps(2) infinite}
+@keyframes grain{0%{transform:translate(0,0)}25%{transform:translate(2%,-1%)}50%{transform:translate(-1%,2%)}75%{transform:translate(1%,1%)}100%{transform:translate(0,0)}}
+header{position:absolute;top:0;left:0;right:0;padding:26px 5vw;display:flex;justify-content:space-between;align-items:center;z-index:8;border-bottom:1px solid #d8b56d33}
+.brand{letter-spacing:.2em;text-transform:uppercase;color:var(--gold2);font-size:12px;font-weight:700}.chapter{color:#aab6c8;font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+.scene{position:absolute;inset:0;padding:14vh 8vw 13vh;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(260px,.92fr);gap:4vw;align-items:center;opacity:0;transform:translateY(22px) scale(1.015);transition:opacity 1s ease,transform 1.2s cubic-bezier(.2,.7,.2,1);pointer-events:none}
+.scene.active{opacity:1;transform:none;pointer-events:auto}
+.copy{max-width:760px;position:relative;z-index:3}.eyebrow{color:var(--gold);font-size:12px;letter-spacing:.24em;text-transform:uppercase;margin-bottom:22px}.title{font-size:clamp(32px,5vw,72px);line-height:1.04;letter-spacing:-.04em;margin:0 0 26px;font-weight:650}.desc{font-size:clamp(15px,1.45vw,20px);line-height:1.65;color:#c2ccda;max-width:690px}.rule{height:1px;width:110px;background:var(--gold);margin:30px 0}.credit{color:var(--gold2);font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+.visual{height:min(55vh,520px);min-height:260px;position:relative;overflow:hidden;border:1px solid #d8b56d55;border-radius:4px;background:linear-gradient(145deg,#13243a,#0b1220 70%);box-shadow:0 30px 100px #0008}
+.visual:before,.visual:after{content:"";position:absolute;border:1px solid #d8b56d44;border-radius:50%;width:70%;aspect-ratio:1;left:15%;top:15%;animation:orbit 22s linear infinite}
+.visual:after{width:48%;left:26%;top:26%;animation-duration:15s;animation-direction:reverse;border-color:#9bc8e055}
+@keyframes orbit{to{transform:rotate(360deg)}}
+.orb{position:absolute;width:18px;height:18px;border-radius:50%;background:var(--gold2);box-shadow:0 0 25px var(--gold);left:50%;top:50%;animation:pulse 2.8s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.8);box-shadow:0 0 45px var(--gold)}}
+.network{position:absolute;inset:8%;width:84%;height:84%;opacity:.85}.network line{stroke:#d8b56d;stroke-width:1;stroke-opacity:.55}.network circle{fill:#e9cf91;filter:drop-shadow(0 0 5px #d8b56d)}
+.data-label{position:absolute;color:#d9e3ef;font-size:10px;letter-spacing:.18em;text-transform:uppercase;background:#0a1220cc;border:1px solid #d8b56d55;padding:8px 10px;animation:float 5s ease-in-out infinite}
+.data-label:nth-child(2){top:16%;left:8%}.data-label:nth-child(3){right:7%;top:36%;animation-delay:-2s}.data-label:nth-child(4){bottom:16%;left:25%;animation-delay:-3s}
+@keyframes float{50%{transform:translateY(-12px)}}
+footer{position:absolute;bottom:0;left:0;right:0;padding:22px 5vw 25px;z-index:9;background:linear-gradient(0deg,#080d18f5,#080d1800)}
+.progress{height:2px;background:#ffffff22;margin-bottom:18px}.bar{height:100%;width:0;background:var(--gold);transition:width .3s linear}
+.controls{display:flex;align-items:center;gap:14px}.controls button{background:#132238;border:1px solid #d8b56d66;color:var(--gold2);padding:9px 14px;border-radius:2px;cursor:pointer}.controls button:hover{background:#213651}.time{font-size:12px;color:#aeb9ca;min-width:90px}.hint{margin-left:auto;font-size:11px;color:#8392a7;letter-spacing:.12em;text-transform:uppercase}
+#captions{position:absolute;z-index:7;bottom:105px;left:10%;right:10%;text-align:center;color:#fff;font-size:clamp(14px,1.5vw,20px);text-shadow:0 2px 10px #000;background:#08101bbd;padding:10px 16px;min-height:24px}
+@media(max-width:760px){header{padding:18px 5vw}.scene{grid-template-columns:1fr;padding:13vh 7vw 18vh;gap:18px;align-content:center}.visual{height:24vh;min-height:150px}.title{font-size:clamp(30px,8vw,48px)}.desc{font-size:14px;line-height:1.45}.rule{margin:16px 0}.copy .eyebrow{margin-bottom:12px}#captions{bottom:88px}.hint{display:none}}
+</style>
+</head>
+<body>
+<div id="film">
+<div class="grain"></div>
+<header><div class="brand">Private Commercial Intelligence</div><div class="chapter" id="chapter">Opening · Vision</div></header>
+<div id="scenes"></div><div id="captions" aria-live="polite"></div>
+<footer><div class="progress"><div class="bar" id="bar"></div></div><div class="controls"><button id="prev" aria-label="Previous scene">←</button><button id="toggle">Pause</button><button id="next" aria-label="Next scene">→</button><span class="time" id="time">00:00 / 05:00</span><span class="hint">A conceptual framework · An original vision</span></div></footer>
+</div>
+<script>
+const scenes=[
+["Opening","Private Commercial & Strategic Intelligence Concepts","An original vision by Mohammad Abuarqoub. A connected way to understand companies, markets, products, people and commercial relationships.","A connected world of business intelligence begins with asking better questions."],
+["01 / Corporate identity","Corporate Intelligence & Commercial Identity","Build a clear picture of what a company does, what it sells, how it earns, who it serves, and how its public identity compares with available evidence. Identify strengths, weaknesses, opportunities and risks.","Understand the company before evaluating the opportunity."],
+["02 / Buyer intelligence","Buyer Intelligence & Sales Opportunities","Understand buyer needs, markets, products in use, supplier relationships and credible indicators of purchasing capacity. Match the right offer to the right buyer and prioritize opportunities.","Find buyers whose needs align with the offer."],
+["03 / Supplier intelligence","Seller & Supplier Intelligence","Assess supplier capabilities, specifications, pricing, terms and markets. Verify available information and compare quality, price, suitability and commercial risk.","Choose suppliers through evidence, not assumptions."],
+["04 / Discovery","Commercial Discovery & Opportunity Identification","Discover manufacturers, importers, exporters, agents, distributors, wholesalers, retailers and companies seeking new markets. Organize prospects by geography, sector and role.","Turn fragmented market signals into a structured prospect landscape."],
+["05 / Geography","Geographic Intelligence & Market Analysis","Map companies, buyers, suppliers and competitors. Compare cities and countries, identify commercial clusters and assess locations for branches, distribution and partnerships.","Location shapes access, cost, competition and opportunity."],
+["06 / Products","Product & Service Intelligence","Examine specifications, quality, value, competitor products and prices, presentation, marketing message, audience fit and differentiation. Identify weaknesses, improvements and new markets.","A product succeeds when its value meets a real market need."],
+["07 / Competition","Competitor Intelligence","Understand direct and indirect competitors, their products, pricing, audiences, channels, public expansion and positioning. Identify market gaps and credible ways to differentiate.","Know the competitive landscape before choosing a position."],
+["08 / Finance","Financial Analysis & Economic Indicators","Review revenue, growth, costs, gross and net profit, expenses and margins. Where reliable data exists, examine cash flow, liquidity, working capital, inventory, receivables, payables and break-even. Never invent missing figures.","Sound decisions require reliable financial evidence."],
+["09 / Sales","Sales Intelligence & Commercial Performance","Analyze sales by employee, product and department, conversion, average deal value, sales-cycle duration, wins and losses, period comparisons and channel performance. Translate findings into improvement actions.","Measure performance to understand where growth can come from."],
+["10 / People","Employee & Human Resources Intelligence","Review professional experience, education, qualifications, certificates, roles, skills and training needs using fair indicators. Protect personal information and respect employee privacy.","People intelligence must be useful, fair and responsible."],
+["11 / Growth","Business Development & Commercial Growth","Explore new sectors and markets, evaluate international expansion, market-entry feasibility, product and channel fit, cooperation opportunities, barriers and risks. Build measurable plans and follow-up.","Convert insight into a practical growth roadmap."],
+["12 / Partnerships","International Relationships & Partnerships Intelligence","Identify potential partners, distributors, agents, importers and exporters. Assess shared markets, product fit and cooperation models, preparing for informed negotiation and lasting relationships.","Strong partnerships connect complementary capabilities and markets."],
+["13 / Decisions","Strategic Decision & Scenario Analysis","Define objectives and problems, compare alternatives, assess strengths, weaknesses, opportunities, risks, costs and returns. Build optimistic, moderate and pessimistic scenarios, rank options and review outcomes.","Compare possible futures before committing resources."],
+["14 / Knowledge","Reporting, Knowledge & Decision Records","Create structured company, market, competitor, buyer, supplier, financial, sales and employee reports. Record decisions, reasons, sources and dates, then compare findings over time.","Preserve knowledge so every decision builds on the last."],
+["15 / Monitoring","Commercial Monitoring & Alerts","Monitor public company changes, launches, expansion, published prices and competitor or supplier news. Flag meaningful changes and opportunities. Monitoring depends on suitable sources and integrations.","A changing market requires timely, verified signals."],
+["16 / Trust","Information Reliability & Data Protection","Document sources and dates. Separate facts from estimates and assumptions, review conflicts and confidence levels, never invent missing data, and protect business and financial information through privacy and access controls.","Reliable intelligence depends on accuracy, privacy and responsibility."],
+["Method","From Information to Action","Collect. Verify. Classify. Connect. Analyze. Identify opportunities. Assess risks. Compare alternatives. Decide. Implement. Monitor. Measure. Update. Each stage informs the next.","A disciplined cycle turns information into useful commercial knowledge."],
+["Hypothetical example","A Jordanian Company Entering Europe","Illustratively assess product specifications and price, suitable European markets, sector companies, importers and distributors, competing offers, target customers, suppliers, partners, costs, margins and commercial or regulatory risks. Then shape a market-entry plan and performance indicators. This is a hypothetical example, not a real client result.","A structured market-entry decision begins with evidence and clearly stated assumptions."],
+["Closing","See the Connections. Discover the Opportunity.","Companies, markets, products, people and relationships are interconnected. The purpose of this original conceptual framework is to discover opportunities, understand risks and turn information into knowledge for better commercial decisions.","An original vision by Mohammad Abuarqoub."]
+];
+const root=document.getElementById('scenes');
+scenes.forEach((s,i)=>{const el=document.createElement('section');el.className='scene'+(i===0?' active':'');el.innerHTML='<div class="copy"><div class="eyebrow">'+s[0]+'</div><h1 class="title">'+s[1]+'</h1><p class="desc">'+s[2]+'</p><div class="rule"></div><div class="credit">Mohammad Abuarqoub · Original Conceptual Framework</div></div><div class="visual"><svg class="network" viewBox="0 0 400 400" preserveAspectRatio="xMidYMid meet"><line x1="60" y1="95" x2="190" y2="60"/><line x1="190" y1="60" x2="320" y2="135"/><line x1="60" y1="95" x2="115" y2="285"/><line x1="115" y1="285" x2="300" y2="310"/><line x1="320" y1="135" x2="300" y2="310"/><line x1="190" y1="60" x2="115" y2="285"/><line x1="60" y1="95" x2="300" y2="310"/><circle cx="60" cy="95" r="6"/><circle cx="190" cy="60" r="8"/><circle cx="320" cy="135" r="7"/><circle cx="115" cy="285" r="8"/><circle cx="300" cy="310" r="6"/></svg><div class="orb"></div><div class="data-label">Market signals</div><div class="data-label">Verified insight</div><div class="data-label">Strategic direction</div></div>';root.appendChild(el)});
+let current=0,playing=true,elapsed=0,last=performance.now();const duration=300,sceneDuration=duration/scenes.length;
+const $=id=>document.getElementById(id);
+function show(i){current=Math.max(0,Math.min(scenes.length-1,i));document.querySelectorAll('.scene').forEach((e,n)=>e.classList.toggle('active',n===current));$('chapter').textContent=scenes[current][0];$('captions').textContent=scenes[current][3];}
+function tick(now){const dt=Math.min((now-last)/1000,.2);last=now;if(playing){elapsed+=dt;if(elapsed>=duration){elapsed=0;current=0;show(0)}else{const idx=Math.min(scenes.length-1,Math.floor(elapsed/sceneDuration));if(idx!==current)show(idx)}}$('bar').style.width=(elapsed/duration*100)+'%';const m=Math.floor(elapsed/60),s=Math.floor(elapsed%60);$('time').textContent=String(m).padStart(2,'0')+':'+String(s).padStart(2,'0')+' / 05:00';requestAnimationFrame(tick)}
+$('toggle').onclick=()=>{playing=!playing;$('toggle').textContent=playing?'Pause':'Play';if(playing)last=performance.now()};
+$('next').onclick=()=>{elapsed=Math.min(duration-1,(current+1)*sceneDuration);show(current+1)};
+$('prev').onclick=()=>{elapsed=Math.max(0,(current-1)*sceneDuration);show(current-1)};
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')$('next').click();if(e.key==='ArrowLeft')$('prev').click();if(e.key===' ')$('toggle').click()});
+show(0);requestAnimationFrame(tick);
+</script>
+</body></html>
