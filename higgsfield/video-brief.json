@@ -1,0 +1,28 @@
+{
+  "project": "Mohammad Abuarqoub — Professional Introduction",
+  "purpose": "Create a polished English-language professional introduction video using the user's own portrait.",
+  "output": {
+    "aspect_ratio": "16:9",
+    "target_duration_seconds": 10,
+    "resolution": "720p",
+    "audio": "Do not synthesize spoken dialogue unless the selected model explicitly supports reliable speech and lip-sync. Prefer a silent visual master if not."
+  },
+  "identity": {
+    "source": "User-supplied portrait only",
+    "preserve_identity": true,
+    "avoid_face_reconstruction": true
+  },
+  "spoken_script": "Business opportunities are everywhere, but recognizing the right ones requires experience, strategic thinking, and the ability to understand markets. My focus is on business development, identifying growth opportunities, building international partnerships, expanding into new markets, improving commercial performance, and turning business challenges into practical strategies. I also bring specialized experience in diamonds and luxury watches, including GIA-based diamond grading and evaluation. My goal is simple: to help businesses see opportunities, make smarter decisions, and achieve sustainable growth.",
+  "end_card": {
+    "name": "Mohammad Abuarqoub",
+    "title": "Business Growth & International Development Consultant"
+  },
+  "visual_direction": "Premium corporate style, natural professional presence, subtle camera movement, refined modern office background, neutral dark navy and warm gold accents, realistic lighting, no exaggerated gestures, no added text except the end card.",
+  "execution_notes": [
+    "Use the connected Higgsfield integration from ChatGPT; GitHub does not activate the Higgsfield account.",
+    "Do not expose API keys or credentials in this repository.",
+    "Check the selected model and credit estimate before submitting any paid generation.",
+    "Use only the user's supplied portrait; do not substitute a generated face.",
+    "Keep this project separate from the CV and portfolio website."
+  ]
+}
